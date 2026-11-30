@@ -29,8 +29,6 @@ cp ../transformer_ee_csv/mag_moment_data.csv.xz ./transformer_ee/data/nova/magMo
 python -c "import torch, sys; sys.exit(0 if torch.cuda.is_available() else 'NO GPU VISIBLE - not starting')" && { nohup python -u train_script_nova.py > nohup.out 2>&1 & }
 ```
 
-
-
 ### ssh vs web access
 
 I am using EAF via ssh whereas you probably will be using it over the web browser.
