@@ -159,7 +159,7 @@ cp -r /pnfs/nova/scratch/users/$USER/transformer_ee_csv .
 cd transformer_ee_csv
 cp  ../nova_data_extractor/merge_csv.sh .
 chmod +x merge_csv.sh
-./merge_csv.sh mag_moment_data.csv.xz mag_moment_data/enhanced_nu-on-e_data/nominal/dataset_*.csv mag_moment_data/nd_background_data/nominal/dataset_*.csv mag_moment_data/nu_e_cc_data/nominal/dataset_*.csv
+nohup ./merge_csv.sh mag_moment_data.csv.xz mag_moment_data/enhanced_nu-on-e_data/nominal/dataset_*.csv mag_moment_data/nd_background_data/nominal/dataset_*.csv mag_moment_data/nu_e_cc_data/nominal/dataset_*.csv &
 ```
 
 
